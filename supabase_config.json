@@ -1,7 +1,6 @@
 {
-    "supabase_url": "https://YOUR_PROJECT_ID.supabase.co",
-    "supabase_key": "YOUR_SUPABASE_ANON_KEY",
+    "supabase_url": "https://ufqbrxbbbghhwocqyvyf.supabase.co",
+    "supabase_key": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InVmcWJyeGJiYmdoaHdvY3F5dnlmIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTU4NTA4NDgsImV4cCI6MjExMTQyNjg0OH0.VatqgBRVrbaFpVcacEWkTf80tngvD_hHnCvIbskAzDQ",
     "table_name": "led_logs",
     "send_interval_sec": 1.0
 }
-
