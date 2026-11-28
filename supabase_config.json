@@ -1,0 +1,7 @@
+{
+    "supabase_url": "https://YOUR_PROJECT_ID.supabase.co",
+    "supabase_key": "YOUR_SUPABASE_ANON_KEY",
+    "table_name": "led_logs",
+    "send_interval_sec": 1.0
+}
+
